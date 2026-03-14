@@ -1,0 +1,32 @@
+# Configuration files that may contain sensitive information
+config/
+*.conf
+opensense.conf
+secrets/
+
+# Credentials and API keys
+.env
+.env.local
+.env.*.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.backup
+
+# Log files
+*.log
+
+# Temporary files
+tmp/
+temp/
